@@ -45,8 +45,9 @@ add_executable(LEARN_abC
 #        NAR/LinkedList.h
 #        NAR/TheGaje.c
 #        NAR/cForBegginer.c
-        NAR/lastEN.c
-        NAR/FOkemon.c
+#        NAR/lastEN.c
+#        NAR/FOkemon.c
+        SOCS/SOCS19102026.c
         #       TrackVault/index.c
         #       TrackVault/index.h
         #       TrackVault/format.h
